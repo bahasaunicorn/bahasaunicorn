@@ -75,19 +75,20 @@ Setiap perubahan melewati validasi ketat sebelum diterapkan ke Unicorn Lang.
 
 🧠 Kemampuan
 
-Kemampuan Deskripsi
-Code Review Meninjau kode Unicorn Lang secara otomatis
-Bug Detection Mendeteksi bug dan anomali logika
-Auto Patch Menghasilkan patch untuk perbaikan
-Security Audit Mencari celah keamanan dan loophole
-Regression Test Menjalankan uji regresi sebelum rilis
+· Code Review — Meninjau kode Unicorn Lang secara otomatis
+· Bug Detection — Mendeteksi bug dan anomali logika
+· Auto Patch — Menghasilkan patch untuk perbaikan
+· Security Audit — Mencari celah keamanan dan loophole
+· Regression Test — Menjalankan uji regresi sebelum rilis
 
 ---
 
 🔍 Audit Loopholes
 
 <details>
-<summary><b>Klik untuk melihat cakupan audit (klik)</b></summary>
+<summary><b>Klik untuk melihat cakupan audit</b></summary>
+
+<br>
 
 AI Unicorn secara berkala melakukan audit untuk mencari:
 
@@ -105,12 +106,11 @@ Hasil audit dilaporkan dalam bentuk Ringkasan Temuan, Tingkat Keparahan (Low/Med
 📊 Statistik GitHub
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=bahasaunicorn&show_icons=true&theme=tokyonight&hide_border=true&title_color=ff69b4&icon_color=ff69b4" height="150" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=bahasaunicorn&theme=tokyonight&hide_border=true&ring=ff69b4&fire=ff69b4&currStreakNum=ffffff" height="150" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=bahasaunicorn&theme=tokyonight" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=bahasaunicorn&theme=tokyonight&hide_border=true&color=ff69b4&line=ff69b4&point=ffffff" width="100%" />
+  <img src="https://github-profile-trophy.vercel.app/?username=bahasaunicorn&theme=tokyonight&margin-w=15&margin-h=15&no-frame=true" width="100%" />
 </p>
 
 ---
